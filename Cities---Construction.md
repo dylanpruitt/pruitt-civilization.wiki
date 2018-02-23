@@ -1,6 +1,6 @@
 # Cities - Construction
 
-The rate that Buildings are constructed in pruitt-civilization is determined by a few factors:
+The rate that Buildings are constructed in pruitt-civilization is determined by the city's Production value and a few factors:
 
 +**5**% if the Civilization has researched Masonry
 
