@@ -16,7 +16,7 @@ Terrain also influences how well units perform in combat.
 
 For example, Catapults get a _30_% damage boost on Mountain terrain, but their damage in Forest terrain is reduced by _45_%.
 
-Units can be trained (also not added yet) to perform better on terrain (such as Mountains) to offset this.
+Units can be trained to perform better on terrain (such as Mountains) to offset this.
 
 **_Health and Experience_**
 
