@@ -1,7 +1,5 @@
 ### Combat
 
-Combat is a feature that has yet to be implemented into the game, but will be soon.
-
 There are many factors that determine how well a unit will perform in combat.
 
 **_Combat Strength_**
@@ -27,3 +25,7 @@ Units perform worse when they have less health in combat.
 Units can also receive combat boosts from how much experience they have had in battle.
 
 To view a unit's details, press u -> d -> unit ID you want to browse.
+
+**_Special Combat Mechanics_**
+
+Some units are _ranged_, which means they can attack enemy units from afar. In ranged combat, the only units that can attack a ranged attacker back are other ranged units. However, these units are weaker in melee combat than normal units.
